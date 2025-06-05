@@ -15,8 +15,8 @@ Some features you can find within Password Leak Notifier include:
 - Sprint Retrospectives
 
 ## Team Members
-- Jake Arnold (Team Leader & Backend Engineer)
-- Alaa Ahmed (Frontend Engineer)
-- Mary Navaroli (Platform Engineer)
-- Sadman Nihal (QA Engineer)
+- Jake Arnold (hq2834@wayne.edu) - Team Leader & Backend Engineer
+- Alaa Ahmed (hi4313@wayne.edu) - Frontend Engineer
+- Mary Navaroli (hi6760@wayne.edu) - Platform Engineer
+- Sadman Nihal (hh0384@wayne.edu) - QA Engineer
 
