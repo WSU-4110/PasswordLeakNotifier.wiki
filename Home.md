@@ -11,7 +11,7 @@ Some features you can find within Password Leak Notifier include:
 
 ## Meetings
 - [Standup Meetings](https://github.com/WSU-4110/PasswordLeakNotifier/wiki/Standup-Meetings)
-- Sprint Meetings
+- [Sprint Meetings](https://github.com/WSU-4110/PasswordLeakNotifier/wiki/Sprint-Meetings)
 - Sprint Retrospectives
 
 ## Team Members
