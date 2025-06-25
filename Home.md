@@ -12,7 +12,7 @@ Some features you can find within Password Leak Notifier include:
 ## Meetings
 - [Standup Meetings](https://github.com/WSU-4110/PasswordLeakNotifier/wiki/Standup-Meetings)
 - [Sprint Meetings](https://github.com/WSU-4110/PasswordLeakNotifier/wiki/Sprint-Meetings)
-- Sprint Retrospectives
+- [Sprint Retrospectives](https://github.com/WSU-4110/PasswordLeakNotifier/wiki/Sprint-Retrospectives)
 
 ## Team Members
 - Jake Arnold (hq2834@wayne.edu) - Team Leader & Backend Engineer
