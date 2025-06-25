@@ -10,3 +10,16 @@ Roles:
 - Jake Arnold: Implementing the email submission endpoint with input validation and integrating the HaveIBeenPwned API to retrieve breach dates and links
 - Mary Navaroli: Adding automatic hourly email check functionality and implementing backend to store user searches and data
 - Sadman Nihal: Working alongside on developing the UI and making it functional
+
+# Sprint 2
+Attendees: Alaa Ahmed, Jake Arnold, Sadman Nihal  
+Date: June 25th, 2025
+- Planned our vision for the product of Sprint 2
+- Assigned roles to each member 
+
+Roles:
+
+- Alaa Ahmed: Continuing work on frontend, creating a clean display for the breach information returned from the HIBP API
+- Jake Arnold: Polishing the /check-email backend by cleaning up code paths and streamlining the response format, adding a curated domain-to-reset-URL mapping so each breach result includes a trusted reset link, working with the front-end team to wire up the new payload and confirm the UI displays the reset link correctly
+- Mary Navaroli: 
+- Sadman Nihal: 
