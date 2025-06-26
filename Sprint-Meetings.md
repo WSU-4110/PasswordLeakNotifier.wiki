@@ -21,5 +21,5 @@ Roles:
 
 - Alaa Ahmed: Continuing work on frontend, creating a clean display for the breach information returned from the HIBP API
 - Jake Arnold: Polishing the /check-email backend by cleaning up code paths and streamlining the response format, adding a curated domain-to-reset-URL mapping so each breach result includes a trusted reset link, working with the front-end team to wire up the new payload and confirm the UI displays the reset link correctly
-- Mary Navaroli: 
+- Mary Navaroli: Continue implementing the database from sprint 1 by working with the backend team to save breach results associated with an email address and ensuring that the database is reliable
 - Sadman Nihal: 
