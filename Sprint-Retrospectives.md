@@ -2,16 +2,16 @@
 Date: 6/25/2025
 
 Jake Arnold 
-- Start Doing:
+- Continue working on the backend as well as connecting things with the frontend 
 
 Alaa Ahmed 
-- Start Doing: 
+- Continue working on the frontend and making the UI look more polished 
 
 Mary Navaroli 
-- Start Doing:
+- Continue working on the database and making it functional and reliable
 
 Sadman Nihal 
-- Start Doing:
+- Begin working on the frontend by creating graphics and features to make the UI look more complete 
 
 Group
 - Start Doing: Merging and organizing all our branches, communicating more often
