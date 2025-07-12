@@ -15,3 +15,14 @@ Progress:
 To-Do:
 - Alaa Ahmed: Continue working on the UI by adding the template for essential features and making it interactive
 - Mary Navaroli: Begin setting up the Heroku Postgres database
+
+# 7/8 Scrum Meeting
+Attendees: Jake Arnold, Alaa Ahmed, Mary Navaroli, Sadman Nihal  
+Date: July 8th, 2025
+- Discussed project rubric as well as plans for our next steps
+
+To-Do:
+- Begin writing code reviews as well as bug reports
+- Create a ReadMe file
+- Create an installation.md file
+- Continue working on merging branches and finalizing the product 
